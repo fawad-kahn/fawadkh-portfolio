@@ -2,8 +2,8 @@
 
 This folder is the production build for deployment.
 
-- HTML is minified.
-- CSS is minified.
+- HTML
+- CSS
 - JavaScript is wrapped/encoded to make casual source inspection harder.
 - Original development source files are intentionally not included.
 
